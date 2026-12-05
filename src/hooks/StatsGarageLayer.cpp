@@ -94,7 +94,10 @@ void StatsGarageLayer::addStatItem(
     icon->setID(fmt::format("{}-icon", id));
     icon->setScale(scale);
 
-    auto label = Label::create(stats::utils::convertNumToAbbreviatedString(number), "bigFont.fnt");
+    auto const text = Mod::get()->getSettingValue<bool>("abbreviate-numbers")
+        ? stats::utils::convertNumToAbbreviatedString(number)
+        : geode::utils::numToString(number);
+    auto label = Label::create(text, "bigFont.fnt");
     label->setID(fmt::format("{}-label", id));
     label->setScale(0.34f);
 

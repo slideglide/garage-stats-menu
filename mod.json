@@ -1,5 +1,5 @@
 {
-	"geode": "6.0.0-beta.1",
+	"geode": "6.1.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
@@ -8,7 +8,7 @@
 	},
 	"id": "capeling.garage-stats-menu",
 	"name": "Stats Display API",
-	"version": "v2.0.2",
+	"version": "v2.0.3",
 	"developers": ["Capeling", "slideglide"],
 	"description": "API mod to add custom stats into the icon kit",
 	"api": {
@@ -36,6 +36,12 @@
 		"api"
 	],
 	"settings": {
+		"abbreviate-numbers": {
+			"name": "Abbreviate Numbers",
+			"description": "Abbreviate large numbers (e.g. 12.3K)",
+			"type": "bool",
+			"default": true
+		},
 		"stars-stat": {
 			"name": "Enable Stars",
 			"type": "bool",

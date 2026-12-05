@@ -1,3 +1,6 @@
+# v2.0.3
+- Added a setting to toggle number abbreviation
+
 # v2.0.2
 - Port to Geode v6.0.0-beta.1
 - Make the scale parameter in the update functions of the API an `std::optional`
