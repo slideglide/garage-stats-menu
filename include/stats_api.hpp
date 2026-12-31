@@ -65,3 +65,8 @@ GEODE_EVENT_EXPORT(
 );
 
 } // namespace stats_api
+
+class StatChangeEvent : public geode::GlobalEvent<StatChangeEvent, bool(), std::string_view> {
+public:
+    using GlobalEvent::GlobalEvent;
+};

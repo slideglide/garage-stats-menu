@@ -1,3 +1,6 @@
+# v2.0.4
+- Made `StatChangeEvent` public for developers
+
 # v2.0.3
 - Added a setting to toggle number abbreviation
 

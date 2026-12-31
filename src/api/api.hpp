@@ -8,11 +8,6 @@
 #include <Geode/utils/cocos.hpp>
 #include <stats_api.hpp>
 
-class StatChangeEvent : public geode::GlobalEvent<StatChangeEvent, bool(), std::string_view> {
-public:
-    using GlobalEvent::GlobalEvent;
-};
-
 struct StatItem {
     stats_api::NodeProvider provider;
     int displayedNumber;
